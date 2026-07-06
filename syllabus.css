@@ -1,0 +1,186 @@
+/* Syllabus page — extends styles.css with course-card and table styling */
+
+.site-nav a.current {
+  border-color: var(--sage-deep);
+}
+
+.syl-hero {
+  padding: 64px 28px 40px;
+}
+
+.syl-hero h1 {
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  line-height: 1.15;
+}
+
+.syl-hero .tagline {
+  font-style: normal;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 1.05rem;
+  color: var(--ink-soft);
+  max-width: 64ch;
+}
+
+.syl-source {
+  font-size: 13.5px;
+  color: var(--ink-soft);
+  margin-top: -6px;
+}
+
+/* Quick-jump index, styled like a card catalog drawer label list */
+.syl-index {
+  margin-top: 32px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #fff;
+}
+
+.syl-index a {
+  display: grid;
+  grid-template-columns: 90px 1fr auto;
+  gap: 14px;
+  align-items: center;
+  padding: 14px 18px;
+  text-decoration: none;
+  color: var(--ink);
+  border-bottom: 1px dashed var(--line);
+  font-weight: 600;
+  transition: background 0.15s ease;
+}
+
+.syl-index a:last-child { border-bottom: none; }
+
+.syl-index a:hover,
+.syl-index a:focus-visible {
+  background: var(--paper-alt);
+}
+
+.syl-index-code {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--rose-deep);
+}
+
+.syl-index-sem {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 560px) {
+  .syl-index a {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}
+
+/* Course card */
+.course-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 32px;
+  box-shadow: 0 10px 24px -18px rgba(58,52,46,0.4);
+}
+
+.course-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.meta-pill {
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--paper-alt);
+  border: 1px solid var(--line);
+  color: var(--ink-soft);
+}
+
+.course-sub {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--periwinkle-deep);
+  margin: 28px 0 12px;
+}
+
+.course-card h3.course-sub:first-of-type { margin-top: 0; }
+
+.obj-list, .co-list, .reading-list {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.obj-list li, .co-list li, .reading-list li {
+  margin-bottom: 8px;
+  color: var(--ink);
+}
+
+.co-list { list-style: none; padding-left: 0; }
+.co-list li { padding-left: 4px; }
+.co-list strong {
+  color: var(--sage-deep);
+  margin-right: 6px;
+}
+
+.course-text {
+  color: var(--ink);
+  margin: 0;
+}
+
+/* Unit table */
+.unit-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 4px;
+  font-size: 15px;
+}
+
+.unit-table th {
+  text-align: left;
+  background: var(--paper-alt);
+  padding: 10px 14px;
+  font-weight: 700;
+  border-bottom: 2px solid var(--line);
+}
+
+.unit-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.unit-table tr:last-child td { border-bottom: none; }
+
+.unit-table th:last-child,
+.unit-table td:last-child {
+  text-align: center;
+  white-space: nowrap;
+  width: 90px;
+}
+
+@media (max-width: 640px) {
+  .course-card { padding: 22px; }
+  .unit-table { font-size: 13.5px; }
+  .unit-table th, .unit-table td { padding: 8px; }
+}
+
+.syl-footnote {
+  text-align: center;
+}
+
+.syl-footnote p {
+  color: var(--ink-soft);
+  max-width: 60ch;
+  margin: 0 auto 22px;
+}
